@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>CineGraph - Movie Discovery</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="logo">🎬 CineGraph</div>
+
+    <nav>
+      <a href="#movies">Movies</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="badge">GRAPH-POWERED MOVIE DISCOVERY</p>
+
+        <h1>Discover movies through their connections.</h1>
+
+        <p class="hero-text">
+          Explore movies, actors, directors and graph-based recommendations
+          powered by CognoDB.
+        </p>
+
+        <div class="search-box">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search for a movie..."
+            autocomplete="off"
+          />
+
+          <button id="searchButton">Search</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="movies" class="movies-section">
+
+      <div class="section-heading">
+        <div>
+          <p class="section-label">EXPLORE</p>
+          <h2>Movie Collection</h2>
+        </div>
+
+        <p id="movieCount" class="movie-count">Loading movies...</p>
+      </div>
+
+      <div id="statusMessage" class="status-message">
+        Loading movies...
+      </div>
+
+      <div id="movieGrid" class="movie-grid"></div>
+
+    </section>
+
+    <section id="details" class="details-section hidden">
+
+      <button id="backButton" class="back-button">
+        ← Back to movies
+      </button>
+
+      <div id="movieDetails"></div>
+
+    </section>
+
+    <section id="about" class="about-section">
+
+      <p class="section-label">ABOUT CINEGRAPH</p>
+
+      <h2>Why a graph database?</h2>
+
+      <p>
+        Movies naturally have many connections. A movie can be connected to
+        actors, directors and genres, and those connections can be used to
+        discover related movies.
+      </p>
+
+      <div class="connection-flow">
+        <span>Movie</span>
+        <span>→</span>
+        <span>Actor</span>
+        <span>→</span>
+        <span>Movie</span>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 CineGraph • Powered by CognoDB</p>
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
